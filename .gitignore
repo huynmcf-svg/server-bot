@@ -1,0 +1,6 @@
+node_modules
+.env
+
+# Dữ liệu lead (chứa thông tin khách hàng) – không commit
+leads.csv
+leads.jsonl
